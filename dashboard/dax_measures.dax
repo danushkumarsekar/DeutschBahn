@@ -1,0 +1,94 @@
+-- ==============================================================================
+-- Deutsche Bahn Rail & Weather — Power BI Semantic Layer (DAX Measures)
+-- Rule: ALWAYS use DIVIDE(SUM(...), SUM(...)) for ratios (never AVG of averages).
+-- Create a dedicated "_Measures" table in Power BI Desktop (Enter Data -> blank).
+-- ==============================================================================
+
+-- 1. Core Volume Measures (from fact_train_stops)
+Total Stops =
+SUM ( fact_train_stops[stop_count] )
+
+Active Stops =
+SUM ( fact_train_stops[active_stop_flag] )
+
+Canceled Stops =
+SUM ( fact_train_stops[canceled_flag] )
+
+Punctual Stops (DB <6m) =
+SUM ( fact_train_stops[punctual_db_flag] )
+
+Severe Delayed Stops (>=15m) =
+SUM ( fact_train_stops[severe_delay_15m_flag] )
+
+-- 2. Headline Reliability KPIs (Format as Percentage, 1 decimal place)
+DB Punctuality % (<6m) =
+DIVIDE ( [Punctual Stops (DB <6m)], [Active Stops], 0 )
+
+Strict Punctuality % (<3m) =
+DIVIDE ( SUM ( fact_train_stops[punctual_3m_flag] ), [Active Stops], 0 )
+
+Cancellation Rate % =
+DIVIDE ( [Canceled Stops], [Total Stops], 0 )
+
+Severe Delay Rate % (>=15m) =
+DIVIDE ( [Severe Delayed Stops (>=15m)], [Active Stops], 0 )
+
+-- 3. Delay Severity KPI (Format as Decimal, 2 decimal places)
+Avg Active Delay (min) =
+DIVIDE ( SUM ( fact_train_stops[active_delay_min] ), [Active Stops], 0 )
+
+-- 4. Benchmark Target (80% Operational Punctuality Target)
+Punctuality Target % =
+0.80
+
+Punctuality vs Target (pp) =
+( [DB Punctuality % (<6m)] - [Punctuality Target %] ) * 100
+
+-- 5. Weather Measures (from Fact 2: fact_weather_daily via shared dim_date & dim_weather_city)
+Avg Daily Precipitation (mm) =
+AVERAGE ( fact_weather_daily[precipitation_mm] )
+
+Rainy City-Days =
+SUM ( fact_weather_daily[rainy_day_flag] )
+
+Heavy Rain City-Days =
+SUM ( fact_weather_daily[heavy_rain_day_flag] )
+
+Max Wind Speed (km/h) =
+MAX ( fact_weather_daily[wind_max_kmh] )
+
+-- 6. Weather vs Rail Comparison Measures (from gold_weather_delay_impact for Page 2)
+Avg Delay on Dry Days (min) =
+CALCULATE (
+    DIVIDE (
+        SUM ( gold_weather_delay_impact[total_active_delay_min] ),
+        SUM ( gold_weather_delay_impact[active_stops] ),
+        0
+    ),
+    gold_weather_delay_impact[weather_condition] = "Dry (<1mm)"
+)
+
+Avg Delay on Heavy Rain Days (min) =
+CALCULATE (
+    DIVIDE (
+        SUM ( gold_weather_delay_impact[total_active_delay_min] ),
+        SUM ( gold_weather_delay_impact[active_stops] ),
+        0
+    ),
+    gold_weather_delay_impact[weather_condition] = "Heavy Rain (>=5mm)"
+)
+
+-- 7. Data Quality & Trust Measures (for Page 3: Data Quality)
+Total Bronze Rows Ingested =
+SUM ( gold_data_quality_summary[bronze_rows] )
+
+Total Quarantined & Deduped Rows =
+SUM ( gold_data_quality_summary[quarantine_rows] )
+    + SUM ( gold_data_quality_summary[duplicates_removed] )
+
+Timetable Join Coverage % =
+DIVIDE (
+    CALCULATE ( [Total Stops], fact_train_stops[has_timetable_match] = TRUE () ),
+    [Total Stops],
+    0
+)
