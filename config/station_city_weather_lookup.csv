@@ -1,0 +1,108 @@
+station_name,weather_city,state,latitude,longitude
+Aachen Hbf,Koeln,North Rhine-Westphalia,50.9375,6.9603
+Aschaffenburg Hbf,Frankfurt,Bavaria,50.1109,8.6821
+Augsburg Hbf,Muenchen,Bavaria,48.1351,11.5820
+Bad Oldesloe,Hamburg,Schleswig-Holstein,53.5511,9.9937
+Bamberg,Nuernberg,Bavaria,49.4521,11.0767
+Berlin Friedrichstraße,Berlin,Berlin,52.5200,13.4050
+Berlin Gesundbrunnen,Berlin,Berlin,52.5200,13.4050
+Berlin Hauptbahnhof,Berlin,Berlin,52.5200,13.4050
+Berlin Ostbahnhof,Berlin,Berlin,52.5200,13.4050
+Berlin Ostkreuz,Berlin,Berlin,52.5200,13.4050
+Berlin Potsdamer Platz,Berlin,Berlin,52.5200,13.4050
+Berlin Südkreuz,Berlin,Berlin,52.5200,13.4050
+Berlin Zoologischer Garten,Berlin,Berlin,52.5200,13.4050
+Berlin-Lichtenberg,Berlin,Berlin,52.5200,13.4050
+Berlin-Spandau,Berlin,Berlin,52.5200,13.4050
+Berlin-Wannsee,Berlin,Berlin,52.5200,13.4050
+Bielefeld Hbf,Hannover,North Rhine-Westphalia,52.3759,9.7320
+Bietigheim-Bissingen,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Bochum Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Bonn Hbf,Koeln,North Rhine-Westphalia,50.9375,6.9603
+Braunschweig Hbf,Hannover,Lower Saxony,52.3759,9.7320
+Bremen Hbf,Bremen,Bremen,53.0793,8.8017
+Bruchsal,Mannheim,Baden-Wuerttemberg,49.4875,8.4660
+Chemnitz Hbf,Dresden,Saxony,51.0504,13.7373
+Cottbus Hbf,Berlin,Brandenburg,52.5200,13.4050
+Darmstadt Hbf,Frankfurt,Hesse,50.1109,8.6821
+Dortmund Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Dresden Hbf,Dresden,Saxony,51.0504,13.7373
+Dresden-Neustadt,Dresden,Saxony,51.0504,13.7373
+Duisburg Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Düsseldorf Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Erfurt Hbf,Erfurt,Thuringia,50.9848,11.0299
+Essen Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Flughafen BER,Berlin,Brandenburg,52.5200,13.4050
+Frankfurt (Main) Hbf,Frankfurt,Hesse,50.1109,8.6821
+Frankfurt (Main) Süd,Frankfurt,Hesse,50.1109,8.6821
+Frankfurt (Oder),Berlin,Brandenburg,52.5200,13.4050
+Freiburg (Breisgau) Hbf,Freiburg,Baden-Wuerttemberg,47.9990,7.8421
+Fulda,Frankfurt,Hesse,50.1109,8.6821
+Fürth (Bay) Hbf,Nuernberg,Bavaria,49.4521,11.0767
+Gelsenkirchen Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Gießen,Frankfurt,Hesse,50.1109,8.6821
+Göttingen,Hannover,Lower Saxony,52.3759,9.7320
+Hagen Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Halle (Saale) Hbf,Leipzig,Saxony-Anhalt,51.3397,12.3731
+Hamburg Dammtor,Hamburg,Hamburg,53.5511,9.9937
+Hamburg Hbf,Hamburg,Hamburg,53.5511,9.9937
+Hamburg-Altona,Hamburg,Hamburg,53.5511,9.9937
+Hamburg-Harburg,Hamburg,Hamburg,53.5511,9.9937
+Hamm (Westf) Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Hanau Hbf,Frankfurt,Hesse,50.1109,8.6821
+Hannover Hbf,Hannover,Lower Saxony,52.3759,9.7320
+Heidelberg Hbf,Mannheim,Baden-Wuerttemberg,49.4875,8.4660
+Herford,Hannover,North Rhine-Westphalia,52.3759,9.7320
+Hildesheim Hbf,Hannover,Lower Saxony,52.3759,9.7320
+Ingolstadt Hbf,Muenchen,Bavaria,48.1351,11.5820
+Kaiserslautern Hbf,Mannheim,Rhineland-Palatinate,49.4875,8.4660
+Karlsruhe Hbf,Mannheim,Baden-Wuerttemberg,49.4875,8.4660
+Kassel Hbf,Erfurt,Hesse,50.9848,11.0299
+Kassel-Wilhelmshöhe,Erfurt,Hesse,50.9848,11.0299
+Kiel Hbf,Hamburg,Schleswig-Holstein,53.5511,9.9937
+Koblenz Hbf,Koeln,Rhineland-Palatinate,50.9375,6.9603
+Köln Hbf,Koeln,North Rhine-Westphalia,50.9375,6.9603
+Köln Messe/Deutz,Koeln,North Rhine-Westphalia,50.9375,6.9603
+Landshut (Bay) Hbf,Muenchen,Bavaria,48.1351,11.5820
+Leipzig Hbf,Leipzig,Saxony,51.3397,12.3731
+Ludwigshafen (Rhein) Hbf,Mannheim,Rhineland-Palatinate,49.4875,8.4660
+Lübeck Hbf,Hamburg,Schleswig-Holstein,53.5511,9.9937
+Lüneburg,Hamburg,Lower Saxony,53.5511,9.9937
+Magdeburg Hbf,Leipzig,Saxony-Anhalt,51.3397,12.3731
+Mainz Hbf,Frankfurt,Rhineland-Palatinate,50.1109,8.6821
+Mannheim Hbf,Mannheim,Baden-Wuerttemberg,49.4875,8.4660
+Mönchengladbach Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+München Hbf,Muenchen,Bavaria,48.1351,11.5820
+München Ost,Muenchen,Bavaria,48.1351,11.5820
+München-Pasing,Muenchen,Bavaria,48.1351,11.5820
+Münster (Westf) Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Neumünster,Hamburg,Schleswig-Holstein,53.5511,9.9937
+Neuss Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Neustadt (Weinstr) Hbf,Mannheim,Rhineland-Palatinate,49.4875,8.4660
+Nürnberg Hbf,Nuernberg,Bavaria,49.4521,11.0767
+Oberhausen Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Offenburg,Freiburg,Baden-Wuerttemberg,47.9990,7.8421
+Oldenburg (Oldb) Hbf,Bremen,Lower Saxony,53.0793,8.8017
+Osnabrück Hbf,Bremen,Lower Saxony,53.0793,8.8017
+Paderborn Hbf,Dortmund,North Rhine-Westphalia,51.5136,7.4653
+Pforzheim Hbf,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Plochingen,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Potsdam Hbf,Berlin,Brandenburg,52.5200,13.4050
+Regensburg Hbf,Nuernberg,Bavaria,49.4521,11.0767
+Rheine,Bremen,North Rhine-Westphalia,53.0793,8.8017
+Rosenheim,Muenchen,Bavaria,48.1351,11.5820
+Rostock Hbf,Rostock,Mecklenburg-Vorpommern,54.0924,12.0991
+Saarbrücken Hbf,Mannheim,Saarland,49.4875,8.4660
+Singen (Hohentwiel),Freiburg,Baden-Wuerttemberg,47.9990,7.8421
+Solingen Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Stuttgart Hbf,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Trier Hbf,Koeln,Rhineland-Palatinate,50.9375,6.9603
+Tübingen Hbf,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Uelzen,Hannover,Lower Saxony,52.3759,9.7320
+Ulm Hbf,Stuttgart,Baden-Wuerttemberg,48.7758,9.1829
+Weimar,Erfurt,Thuringia,50.9848,11.0299
+Wiesbaden Hbf,Frankfurt,Hesse,50.1109,8.6821
+Wolfsburg Hbf,Hannover,Lower Saxony,52.3759,9.7320
+Worms Hbf,Mannheim,Rhineland-Palatinate,49.4875,8.4660
+Wuppertal Hbf,Duesseldorf,North Rhine-Westphalia,51.2277,6.7735
+Würzburg Hbf,Nuernberg,Bavaria,49.4521,11.0767

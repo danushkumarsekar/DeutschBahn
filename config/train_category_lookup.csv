@@ -1,0 +1,66 @@
+train_type,service_category,operator_group,description
+ICE,Long-Distance,DB Fernverkehr,Intercity-Express High-Speed
+IC,Long-Distance,DB Fernverkehr,Intercity Long-Distance
+EC,Long-Distance,International / DB,EuroCity International
+ECE,Long-Distance,International / DB,EuroCity-Express
+RJ,Long-Distance,OeBB,Railjet High-Speed
+RJX,Long-Distance,OeBB,Railjet Xpress
+TGV,Long-Distance,SNCF,Train a Grande Vitesse
+EST,Long-Distance,Eurostar,Eurostar High-Speed
+FLX,Long-Distance,FlixTrain,FlixTrain Intercity
+NJ,Long-Distance,OeBB,Nightjet Overnight
+EN,Long-Distance,International,EuroNight Overnight
+WB,Long-Distance,Westbahn,Westbahn Long-Distance
+ES,Long-Distance,European Sleeper,European Sleeper Overnight
+UEX,Long-Distance,Private Long-Distance,Urlaubs-Express
+D,Long-Distance,Special Long-Distance,D-Zug Express
+S,S-Bahn,S-Bahn Urban,Suburban Rapid Transit
+AKN,S-Bahn,AKN Eisenbahn,Hamburg Suburban Rail
+L-S,S-Bahn,S-Bahn Urban,S-Bahn Line Variant
+RE,Regional,DB Regio / Regional,Regional-Express
+RB,Regional,DB Regio / Regional,Regionalbahn
+IRE,Regional,DB Regio / Regional,Interregio-Express
+FEX,Regional,DB Regio,Berlin Airport Express
+MEX,Regional,Baden-Wuerttemberg,Metropolexpress
+HLB,Regional,Private Regional,Hessische Landesbahn
+VIA,Regional,Private Regional,VIAS Rail
+BRB,Regional,Private Regional,Bayerische Regiobahn
+NWB,Regional,Private Regional,NordWestBahn
+ME,Regional,Private Regional,metronom Eisenbahngesellschaft
+erx,Regional,Private Regional,erixx Regional
+RRB,Regional,Private Regional,RheinRuhrBahn
+SWE,Regional,Private Regional,SWEG Suedwestdeutsche Landesverkehrs
+NBE,Regional,Private Regional,Nordbahn Eisenbahngesellschaft
+ag,Regional,Private Regional,agilis Regional
+SMD,Regional,Private Regional,Sued-Thueringen / Mitteldeutschland
+WFB,Regional,Private Regional,WestfalenBahn
+ENO,Regional,Private Regional,enno Regional
+CB,Regional,Private Regional,City-Bahn Chemnitz
+SBB,Regional,SBB GmbH,Swiss Cross-Border Regional
+N,Regional,Private Regional,Regional Local Service
+TRI,Regional,Private Regional,TRI Train Rental Regional
+TL,Regional,Private Regional,trilex Regional
+TLX,Regional,Private Regional,trilex Express
+RT,Regional,Private Regional,RegioTram Kassel
+ALX,Regional,Private Regional,alex Regional Express
+TCS,Regional,Private Regional,TCS Regional
+STN,Regional,Private Regional,Start Niedersachsen / Regional
+EVB,Regional,Private Regional,Elbe-Weser-Verkehrsbetriebe
+CAN,Regional,Private Regional,Cantus Verkehrsgesellschaft
+SAB,Regional,Private Regional,Schwaebische Alb-Bahn
+SVG,Regional,Private Regional,SVG Regional
+NEX,Regional,Private Regional,National Express Regional
+DPN,Regional,Private Regional,Nahverkehrszug
+DPN-G,Regional,Private Regional,Nahverkehrszug Variant
+SE,Regional,Private Regional,Stadt-Express
+RE80,Regional,Private Regional,Regional-Express Line 80
+TEL,Regional,Private Regional,Regional Service
+Bus,Replacement Bus,SEV / Bus,Rail Replacement Bus (SEV)
+BBUS,Replacement Bus,SEV / Bus,Rail Replacement Bus
+VIABs,Replacement Bus,SEV / Bus,VIAS Rail Replacement Bus
+DZ,Special / Charter,Special,Charter / Excursion Train
+GA,Special / Charter,Special,Special Service
+DBK,Special / Charter,Special,Heritage / Special Rail
+UEF,Special / Charter,Special,Heritage Rail (Ulmer Eisenbahnfreunde)
+LPFT,Special / Charter,Special,Empty / Ferry Positioning Run
+BNV,Special / Charter,Special,Special Regional Service
