@@ -32,11 +32,14 @@ An end-to-end Big Data & Business Intelligence polyglot lakehouse combining **4.
 
 The Power BI Desktop model reads exclusively from the Gold Parquet Star Schema (`data/gold/`). Full step-by-step assembly instructions and copy-paste DAX measures are in [dashboard/powerbi_setup_guide.md](dashboard/powerbi_setup_guide.md) and [dashboard/dax_measures.dax](dashboard/dax_measures.dax).
 
-* **Page 1 — Overview (*What happened?*):** 5 headline KPI cards, daily punctuality trend vs. 80% target, and service category comparison.
-* **Page 2 — Drivers & Weather (*Why did it happen?*):** Top 15 delayed hubs, Dry vs. Rainy polyglot comparison, weekday × hour delay heatmap, and Germany station map.
-* **Page 3 — Data Quality (*Can we trust it?*):** Source reconciliation matrix (`gold_data_quality_summary`), quarantine rule breakdown (`gold_quarantine_rule_breakdown`), and `8/8 pytest` audit badge.
+### Page 1 — Overview (*What happened?*)
+![Page 1: Network Overview](dashboard/page1_overview.png)
 
-*(Add exported screenshots `dashboard/page1_overview.png`, `dashboard/page2_drivers_weather.png`, and `dashboard/page3_data_quality.png` here after saving your `.pbix` file.)*
+### Page 2 — Drivers & Weather Impact (*Why did it happen?*)
+![Page 2: Hub Bottlenecks, Weather Impact & Rush-Hour Heatmap](dashboard/page2_drivers_weather.png)
+
+### Page 3 — Data Quality & Trust (*Can we trust it?*)
+![Page 3: Polyglot Reconciliation & Quarantine Audit](dashboard/page3_data_quality.png)
 
 ---
 
