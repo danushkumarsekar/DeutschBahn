@@ -45,6 +45,8 @@ The Power BI Desktop model reads exclusively from the Gold Parquet Star Schema (
 
 ## 4. Architecture Diagram (3-Tier Polyglot Lakehouse)
 
+* **Interactive Miro Board:** [View Live Miro Architecture & Star Schema Board](https://miro.com/app/board/uXjVEBgaLks=/?share_link_id=593147031693)
+
 ![Deutsche Bahn Rail & Weather 3-Tier Polyglot Architecture](docs/architecture_diagram.png)
 
 ---

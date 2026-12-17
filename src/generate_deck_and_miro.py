@@ -556,6 +556,12 @@ def build_pptx() -> Path:
     p3.font.color.rgb = RGBColor(203, 213, 225)
     p3.space_before = Pt(14)
 
+    p3b = tf10.add_paragraph()
+    p3b.text = "Miro Architecture Board:  https://miro.com/app/board/uXjVEBgaLks=/?share_link_id=593147031693"
+    p3b.font.size = Pt(13)
+    p3b.font.color.rgb = RGBColor(203, 213, 225)
+    p3b.space_before = Pt(8)
+
     p4 = tf10.add_paragraph()
     p4.text = "Cloud Proof:  Amazon S3 (db-rail-punctuality-danush)  ·  MongoDB Atlas (db_rail_lakehouse.weather_daily_raw)"
     p4.font.size = Pt(13)
